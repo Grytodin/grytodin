@@ -1,19 +1,19 @@
 <p align="center">
-  <img src="https://wallpapercat.com/w/full/0/6/7/32656-3840x2160-desktop-4k-your-name-wallpaper-image.jpg" alt="Ночное небо над городом — Your Name" width="100%" />
+  <img src="https://wallpapercat.com/w/full/0/6/7/32656-3840x2160-desktop-4k-your-name-wallpaper-image.jpg" alt="A quiet night beneath the stars" width="400" />
 </p>
 
-### Приветствую тебя, путник! こんにちは。
+### Welcome, traveler. こんにちは。
 
-Спасибо, что заглянул в мой маленький уголок интернета.
+Thanks for stopping by my little corner of the internet.
 
-Я — Grytodin, обычный паренёк из Европы. Люблю музыку, аниме и тихие вечера, когда можно включить любимый плейлист и немного покодить.
+I'm Grytodin, just an ordinary guy from Europe who enjoys anime, music, and quiet evenings spent writing code.
 
-С 2021 года потихоньку занимаюсь Discord-ботами. Обычно пишу на JavaScript, работаю с Node.js, discord.js и MongoDB. Иногда в голову приходит какая-нибудь интересная идея, и я просто пробую её воплотить.
+I've been making Discord bots since 2021, mostly working with JavaScript, Node.js, discord.js, and MongoDB. Every now and then, an idea comes to mind, and I try to turn it into something.
 
-Здесь пока немного пустовато, но надеюсь, что со временем этот хаб будет пополняться маленькими и большими проектами. Посмотрим, что из этого получится.
+It's still a little quiet around here, but hopefully this place will fill up with ideas and projects over time.
 
-А пока — спасибо, что уделил мне немного своего времени. Надеюсь, у тебя сегодня всё хорошо.
+Anyway, I'm glad you stopped by. Hope you're having a good day, wherever you are.
 
-**Заходи ещё, если что. Буду рад.**
+**Drop by again sometime. You're always welcome here.**
 
 またね。♡
