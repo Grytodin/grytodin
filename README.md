@@ -37,28 +37,3 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Grytodin&amp;theme=tokyonight&amp;hide_border=true&amp;background=00000000&amp;ring=7AA2F7&amp;fire=BB9AF7&amp;currStreakLabel=7AA2F7" width="460" alt="GitHub contribution streak" />
 </p>
-
-<!-- profile-stats:start -->
----
-
-<h3 align="center">A little activity · 足あと</h3>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Grytodin&amp;label=Profile%20views&amp;color=5675a8&amp;style=flat" alt="Profile views" />
-  <a href="https://github.com/Grytodin?tab=followers"><img src="https://img.shields.io/github/followers/Grytodin?style=flat&amp;label=Followers&amp;color=5675a8" alt="GitHub followers" /></a>
-  <img src="https://img.shields.io/github/stars/Grytodin?style=flat&amp;label=Stars&amp;color=5675a8" alt="GitHub stars" />
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Grytodin&amp;theme=tokyonight" alt="GitHub statistics" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Grytodin&amp;theme=tokyonight" alt="Languages in public repositories" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Grytodin&amp;theme=tokyonight" alt="Contribution history" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://streak-stats.demolab.com/?user=Grytodin&amp;theme=tokyonight&amp;hide_border=true" alt="Contribution streak" />
-</p>
-<!-- profile-stats:end -->
