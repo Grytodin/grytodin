@@ -1,26 +1,25 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/evening.svg" alt="Grytodin — a little corner of the internet" width="100%" />
+</p>
 
-### こんにちは、Grytodin です。
+<h3 align="center">おかえり。 · Welcome in.</h3>
 
-*Just a guy who enjoys coding, anime, music, and quiet evenings.*
+<p align="center">
+  Hey, I'm Grytodin.<br>
+  I like anime, good music, and making little things with code.<br>
+  Most of the time, those little things turn into Discord bots.
+</p>
 
-<br>
-
-I make Discord bots and little things for fun.<br>
-Sometimes they work, sometimes they don't.<br>
-Always something new to learn.
-
-<br>
-
-`JavaScript` · `Node.js` · `discord.js` · `MongoDB`
-
-<br>
-
-ゆっくり、一歩ずつ。<br>
-<sub>One step at a time.</sub>
+<p align="center">
+  <sub>Usually somewhere between a playlist and a terminal.</sub>
+</p>
 
 <br>
 
-Thanks for stopping by. ♡
+<p align="center">
+  <code>JavaScript</code> &nbsp;·&nbsp; <code>Node.js</code> &nbsp;·&nbsp; <code>discord.js</code> &nbsp;·&nbsp; <code>MongoDB</code>
+</p>
 
-</div>
+<p align="center">
+  <sub>Make yourself comfortable. Stay a little if you like. ♡</sub>
+</p>
