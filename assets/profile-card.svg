@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="344" viewBox="0 0 780 344" role="img" aria-labelledby="title description">
+<title id="title">Grytodin — welcome in</title>
+<desc id="description">Grytodin enjoys anime, music and coding, and builds Discord bots with JavaScript, Node.js, discord.js and MongoDB. One step at a time.</desc>
+<defs>
+ <clipPath id="card"><rect x="1" y="1" width="778" height="342" rx="20"/></clipPath>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22232d"/><stop offset="1" stop-color="#2c2934"/></linearGradient>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#343747"/><stop offset="1" stop-color="#8b707a"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#f6c68b" stop-opacity=".42"/><stop offset="1" stop-color="#f6c68b" stop-opacity="0"/></radialGradient>
+ <clipPath id="window"><rect x="527" y="26" width="227" height="292" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="780" height="344" fill="url(#bg)"/>
+<g clip-path="url(#window)">
+ <rect x="527" y="26" width="227" height="292" fill="url(#sky)"/>
+ <g fill="#e9d8bd" opacity=".8"><circle cx="553" cy="49" r="1.2"/><circle cx="587" cy="83" r="1"/><circle cx="731" cy="53" r="1.4"/><circle cx="705" cy="112" r="1"/><circle cx="613" cy="42" r="1.2"/><circle cx="560" cy="116" r=".8"/></g>
+ <path d="M673 60a27 27 0 1 0 22 37 25 25 0 0 1-22-37Z" fill="#eed8b6"/>
+ <path d="M527 196 572 144 601 167 640 117 699 174 730 146 754 166V318H527Z" fill="#575362"/>
+ <path d="M527 210 578 184 613 204 663 165 710 207 754 181V318H527Z" fill="#424554"/>
+ <path d="M527 244Q566 225 609 237T694 232T754 238V318H527Z" fill="#323744"/>
+ <circle cx="652" cy="245" r="80" fill="url(#light)"/>
+ <g stroke="#292a34" stroke-linejoin="round"><path d="m585 223 62-37 67 37Z" fill="#272b36" stroke-width="4"/><path d="M597 223h105v53H597Z" fill="#74605d" stroke-width="2"/><path d="M608 232h34v31h-34ZM655 232h34v31h-34Z" fill="#edc68d" stroke-width="3"/><path d="M625 232v31m-17-16h34m30-15v31m-17-16h34" fill="none" stroke-width="2"/><path d="M592 275h114" stroke-width="4"/></g>
+ <path d="M527 286Q576 276 620 288T754 279V318H527Z" fill="#242833"/>
+ <g fill="#171c26"><ellipse cx="716" cy="288" rx="19" ry="9"/><ellipse cx="704" cy="278" rx="10" ry="14"/><path d="m695 272 1-13 8 7 8-7 1 13Z"/><path d="M731 288q18 0 16-14" stroke="#171c26" fill="none" stroke-width="6" stroke-linecap="round"/></g>
+ <g stroke="#d3c4d2" stroke-opacity=".14" stroke-width="1"><path d="m530 30 -5 13"/><path d="m589 97 -5 13"/><path d="m648 164 -5 13"/><path d="m707 231 -5 13"/><path d="m536 38 -5 13"/><path d="m595 105 -5 13"/><path d="m654 172 -5 13"/><path d="m713 239 -5 13"/><path d="m542 46 -5 13"/><path d="m601 113 -5 13"/><path d="m660 180 -5 13"/><path d="m719 247 -5 13"/><path d="m548 54 -5 13"/><path d="m607 121 -5 13"/><path d="m666 188 -5 13"/><path d="m725 255 -5 13"/><path d="m554 62 -5 13"/><path d="m613 129 -5 13"/><path d="m672 196 -5 13"/><path d="m731 263 -5 13"/><path d="m560 70 -5 13"/><path d="m619 137 -5 13"/></g>
+ <rect x="527.5" y="26.5" width="226" height="291" rx="12" fill="none" stroke="#d7bbba" stroke-opacity=".22"/>
+</g>
+<g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+ <circle cx="43" cy="46" r="3" fill="#d9aeb3"/>
+ <text x="54" y="50" font-size="12" letter-spacing="2" fill="#d9aeb3">おかえり · WELCOME IN</text>
+ <text x="36" y="106" font-family="Georgia, serif" font-size="47" letter-spacing="-1.7" fill="#f3e7d8">grytodin.</text>
+ <text x="39" y="141" font-size="16" fill="#e6d9d4">Just a guy who likes anime, music and code.</text>
+ <text x="39" y="165" font-size="16" fill="#e6d9d4">I make Discord bots and little things for fun.</text>
+ <text x="39" y="189" font-size="14" fill="#c0b5be">Usually somewhere between a playlist and a terminal.</text>
+ <path d="M39 211H495" stroke="#d7c2ce" stroke-opacity=".17"/>
+ <g font-size="12" fill="#e1d6dc">
+ <rect x="39" y="229" width="98" height="28" rx="7" fill="#393541" stroke="#544b5a"/><text x="88" y="247" text-anchor="middle">JavaScript</text><rect x="145" y="229" width="85" height="28" rx="7" fill="#393541" stroke="#544b5a"/><text x="187.5" y="247" text-anchor="middle">Node.js</text><rect x="238" y="229" width="101" height="28" rx="7" fill="#393541" stroke="#544b5a"/><text x="288.5" y="247" text-anchor="middle">discord.js</text><rect x="347" y="229" width="100" height="28" rx="7" fill="#393541" stroke="#544b5a"/><text x="397" y="247" text-anchor="middle">MongoDB</text>
+ </g>
+ <text x="39" y="294" font-size="13" fill="#d9aeb3">ゆっくり、一歩ずつ。</text>
+ <text x="39" y="315" font-size="12" fill="#b9aeb9">One step at a time. Thanks for stopping by. ♡</text>
+</g>
+</g>
+<rect x="1" y="1" width="778" height="342" rx="20" fill="none" stroke="#776574" stroke-width="1"/>
+</svg>
