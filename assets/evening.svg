@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">Grytodin — a little corner of the internet</title><desc id="desc">A warm evening with a crescent moon, distant hills, a lit Japanese-style house and a resting cat.</desc>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#232635"/><stop offset="1" stop-color="#705b6a"/></linearGradient>
+<linearGradient id="shade"><stop stop-color="#22232e"/><stop offset=".45" stop-color="#22232e" stop-opacity=".96"/><stop offset=".72" stop-color="#22232e" stop-opacity=".15"/><stop offset="1" stop-color="#22232e" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#f6c995" stop-opacity=".32"/><stop offset="1" stop-color="#f6c995" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect x="1" y="1" width="998" height="298" rx="15"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="300" fill="url(#sky)"/>
+<circle cx="610" cy="34" r="1.3" fill="#f3dcc3" opacity=".65"/><circle cx="659" cy="71" r="1" fill="#f3dcc3" opacity=".65"/><circle cx="745" cy="42" r="1.5" fill="#f3dcc3" opacity=".65"/><circle cx="790" cy="84" r="1" fill="#f3dcc3" opacity=".65"/><circle cx="936" cy="42" r="1.5" fill="#f3dcc3" opacity=".65"/><circle cx="888" cy="104" r="1" fill="#f3dcc3" opacity=".65"/><circle cx="561" cy="102" r="1.1" fill="#f3dcc3" opacity=".65"/><circle cx="971" cy="91" r="1" fill="#f3dcc3" opacity=".65"/><circle cx="705" cy="20" r="1" fill="#f3dcc3" opacity=".65"/><circle cx="836" cy="26" r="1" fill="#f3dcc3" opacity=".65"/>
+<path d="M870 44a24 24 0 1 0 23 30 21 21 0 0 1-23-30Z" fill="#f4d5ad"/>
+<path d="M0 220 140 144 218 185 338 130 450 175 573 105 654 150 720 112 848 171 935 120 1000 156V300H0Z" fill="#4a4758"/>
+<path d="M0 227 144 205 256 238 396 172 486 211 604 153 676 202 793 161 864 201 1000 174V300H0Z" fill="#373946"/>
+<path d="M0 249Q160 228 300 260T585 235T810 237T1000 222V300H0Z" fill="#292e39"/>
+<g fill="#e0b48d" opacity=".65"><rect x="605" y="213" width="3" height="3"/><rect x="612" y="213" width="3" height="3"/><rect x="672" y="224" width="3" height="3"/><rect x="678" y="224" width="3" height="3"/><rect x="934" y="205" width="4" height="3"/><rect x="943" y="205" width="4" height="3"/></g>
+<circle cx="780" cy="228" r="95" fill="url(#glow)"/>
+<g stroke="#252833" stroke-linejoin="round">
+<path d="M708 208 775 167 858 208Z" fill="#252833" stroke-width="5"/><path d="m721 203 54-32 68 32" fill="none" stroke="#7d777e" stroke-width="2"/>
+<rect x="724" y="209" width="120" height="57" fill="#685855" stroke-width="3"/><rect x="737" y="218" width="36" height="35" rx="1" fill="#e8b980" stroke-width="3"/>
+<path d="M755 218v35m-18-17h36" stroke-width="2"/>
+<rect x="784" y="218" width="36" height="35" rx="1" fill="#edc58e" stroke-width="3"/><path d="M802 218v35m-18-17h36" stroke-width="2"/>
+<path d="M713 258h142" stroke-width="4"/>
+</g>
+<path d="M0 270Q250 264 500 276T1000 263V300H0Z" fill="#20232c"/>
+<g fill="#171c26"><ellipse cx="911" cy="264" rx="25" ry="12"/><ellipse cx="894" cy="251" rx="13" ry="19"/><path d="m883 241 1-19 10 10 10-10 2 20Z"/><path d="M929 264q24 0 23-19" fill="none" stroke="#171c26" stroke-width="8" stroke-linecap="round"/></g>
+<g fill="none" stroke="#a9a9bb" stroke-opacity=".14" stroke-width="1"><path d="m545 8 -7 18"/><path d="m628 55 -7 18"/><path d="m711 102 -7 18"/><path d="m794 149 -7 18"/><path d="m877 196 -7 18"/><path d="m960 23 -7 18"/><path d="m593 70 -7 18"/><path d="m676 117 -7 18"/><path d="m759 164 -7 18"/><path d="m842 211 -7 18"/><path d="m925 38 -7 18"/><path d="m558 85 -7 18"/><path d="m641 132 -7 18"/><path d="m724 179 -7 18"/><path d="m807 226 -7 18"/><path d="m890 53 -7 18"/><path d="m973 100 -7 18"/><path d="m606 147 -7 18"/><path d="m689 194 -7 18"/><path d="m772 21 -7 18"/><path d="m855 68 -7 18"/><path d="m938 115 -7 18"/><path d="m571 162 -7 18"/><path d="m654 209 -7 18"/><path d="m737 36 -7 18"/><path d="m820 83 -7 18"/><path d="m903 130 -7 18"/><path d="m986 177 -7 18"/></g>
+<rect width="1000" height="300" fill="url(#shade)"/>
+<g font-family="Georgia, 'Times New Roman', serif">
+<text x="54" y="76" font-size="12" letter-spacing="3.5" fill="#d0a6a6">A LITTLE CORNER OF THE INTERNET</text>
+<text x="50" y="143" font-size="60" letter-spacing="-2" fill="#f3e7d9">grytodin.</text>
+<path d="M54 162h38" stroke="#d0a6a6" stroke-width="1.5"/>
+<text x="54" y="197" font-size="18" font-style="italic" fill="#d5c6c8">code, music &amp; quiet evenings.</text>
+</g>
+<text x="54" y="252" fill="#c6afb3" font-family="sans-serif" font-size="13" letter-spacing="2">ゆっくり、一歩ずつ。</text>
+</g>
+<rect x="1" y="1" width="998" height="298" rx="15" fill="none" stroke="#c1b0bd" stroke-opacity=".23"/>
+</svg>
