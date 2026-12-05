@@ -25,15 +25,3 @@
   Thanks for stopping by. Come back anytime.<br />
   <sub>またね。♡</sub>
 </p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Grytodin&amp;label=Visitors&amp;color=526d91&amp;style=flat" alt="Profile views" />
-  <a href="https://github.com/Grytodin?tab=followers"><img src="https://img.shields.io/github/followers/Grytodin?label=Followers&amp;style=flat&amp;color=526d91" alt="GitHub followers" /></a>
-  <a href="https://github.com/Grytodin?tab=repositories"><img src="https://img.shields.io/github/stars/Grytodin?label=Stars&amp;style=flat&amp;color=526d91" alt="GitHub stars" /></a>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Grytodin&amp;theme=tokyonight&amp;hide_border=true&amp;background=00000000&amp;ring=7AA2F7&amp;fire=BB9AF7&amp;currStreakLabel=7AA2F7" width="460" alt="GitHub contribution streak" />
-</p>
