@@ -1,13 +1,27 @@
-<img align="right" width="300" src="https://wallpapercat.com/w/full/0/6/7/32656-3840x2160-desktop-4k-your-name-wallpaper-image.jpg" alt="A quiet night beneath the stars" />
+<p align="center">
+  <img src="https://wallpapercat.com/w/full/0/6/7/32656-3840x2160-desktop-4k-your-name-wallpaper-image.jpg" width="100%" alt="A quiet night beneath the stars" />
+</p>
 
-### Welcome, traveler. こんにちは。
+<h2 align="center">Welcome, traveler.</h2>
 
-I'm Grytodin, just an ordinary guy from Europe.
+<p align="center"><sub>こんにちは。 Glad you found your way here.</sub></p>
 
-I enjoy anime, music, and the occasional late-night coding session. I've been making Discord bots since 2021.
+<p align="center">
+  I'm <b>Grytodin</b>, just an ordinary guy from Europe.<br />
+  I enjoy anime, music, and the occasional late-night coding session.<br />
+  I've been making Discord bots since 2021.
+</p>
 
-It's a little quiet here for now, but I hope this place will slowly fill up with ideas and projects.
+<p align="center">
+  <code>JavaScript</code> · <code>Node.js</code> · <code>discord.js</code> · <code>MongoDB</code>
+</p>
 
-Thanks for stopping by. Come back anytime.
+<p align="center">
+  It's a little quiet around here for now.<br />
+  Hopefully, this little corner of the internet will grow with new ideas and projects.
+</p>
 
-またね。♡
+<p align="center">
+  Thanks for stopping by. Come back anytime.<br />
+  <sub>またね。♡</sub>
+</p>
