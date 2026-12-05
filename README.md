@@ -1,13 +1,19 @@
-### こんにちは、Grytodin です。
+<p align="center">
+  <img src="https://wallpapercat.com/w/full/0/6/7/32656-3840x2160-desktop-4k-your-name-wallpaper-image.jpg" alt="Ночное небо над городом — Your Name" width="100%" />
+</p>
 
-Hey, glad you found your way here.
+### Приветствую тебя, путник! こんにちは。
 
-I spend my free time building Discord bots, watching anime, and listening to the same songs a little too often. Most of my projects start with a simple *what if?* — and some of them end up here.
+Спасибо, что заглянул в мой маленький уголок интернета.
 
-I've been tinkering with bots since 2021. These days, you'll mostly find me working with JavaScript, Node.js, discord.js and MongoDB.
+Я — Grytodin, обычный паренёк из Европы. Люблю музыку, аниме и тихие вечера, когда можно включить любимый плейлист и немного покодить.
 
-There's not much on the public side of my GitHub yet, but I'm always making something.
+С 2021 года потихоньку занимаюсь Discord-ботами. Обычно пишу на JavaScript, работаю с Node.js, discord.js и MongoDB. Иногда в голову приходит какая-нибудь интересная идея, и я просто пробую её воплотить.
 
-Thanks for dropping by. Hope you're having a good day, wherever you are.
+Здесь пока немного пустовато, но надеюсь, что со временем этот хаб будет пополняться маленькими и большими проектами. Посмотрим, что из этого получится.
+
+А пока — спасибо, что уделил мне немного своего времени. Надеюсь, у тебя сегодня всё хорошо.
+
+**Заходи ещё, если что. Буду рад.**
 
 またね。♡
